@@ -1,0 +1,469 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  
+  <!-- Primary Meta Tags -->
+  <meta name="title" content="AmbientNova: Joint Audio-Text Conditioning for Temporally-Aligned Video Animation - Esha Singh">
+  <meta name="description" content="First framework for long-form ambient video generation with precise frame-level audio-visual synchronization, transforming soundscapes into coherent visuals.">
+  <meta name="keywords" content="audio-conditioned video generation, latent diffusion models, temporal alignment, ambient video synthesis, multimodal generation, audio-visual synchronization, video generation">
+  <meta name="author" content="Esha Singh">
+  <meta name="robots" content="index, follow">
+  <meta name="language" content="English">
+  
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="AmbientNova Research">
+  <meta property="og:title" content="AmbientNova: Joint Audio-Text Conditioning for Temporally-Aligned Video Animation">
+  <meta property="og:description" content="First framework for long-form ambient video generation with precise frame-level audio-visual synchronization, transforming soundscapes into coherent visuals.">
+  <meta property="article:published_time" content="2025-01-01T00:00:00.000Z">
+  <meta property="article:author" content="Esha Singh">
+  <meta property="article:section" content="Research">
+  <meta property="article:tag" content="audio-conditioned video generation">
+  <meta property="article:tag" content="latent diffusion models">
+
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="AmbientNova: Joint Audio-Text Conditioning for Temporally-Aligned Video Animation">
+  <meta name="twitter:description" content="First framework for long-form ambient video generation with precise frame-level audio-visual synchronization, transforming soundscapes into coherent visuals.">
+
+  <!-- Academic/Research Specific -->
+  <meta name="citation_title" content="AmbientNova: Joint Audio-Text Conditioning for Temporally-Aligned Video Animation">
+  <meta name="citation_author" content="Singh, Esha">
+  <meta name="citation_publication_date" content="2025">
+  
+  <!-- Additional SEO -->
+  <meta name="theme-color" content="#2563eb">
+  <meta name="msapplication-TileColor" content="#2563eb">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  
+  <!-- Preconnect for performance -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://ajax.googleapis.com">
+  <link rel="preconnect" href="https://documentcloud.adobe.com">
+  <link rel="preconnect" href="https://cdn.jsdelivr.net">
+
+
+  <title>AmbientNova: Joint Audio-Text Conditioning for Temporally-Aligned Video Animation - Esha Singh | Academic Research</title>
+  
+  <!-- Favicon and App Icons -->
+  <link rel="icon" type="image/x-icon" href="static/images/favicon.ico">
+  <link rel="apple-touch-icon" href="static/images/favicon.ico">
+  
+  <!-- Critical CSS - Load synchronously -->
+  <link rel="stylesheet" href="static/css/bulma.min.css">
+  <link rel="stylesheet" href="static/css/index.css">
+  
+  <!-- Non-critical CSS - Load asynchronously -->
+  <link rel="preload" href="static/css/bulma-carousel.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
+  <link rel="preload" href="static/css/bulma-slider.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
+  <link rel="preload" href="static/css/fontawesome.all.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
+  <link rel="preload" href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1/css/academicons.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
+  
+  <!-- Fallback for browsers that don't support preload -->
+  <noscript>
+    <link rel="stylesheet" href="static/css/bulma-carousel.min.css">
+    <link rel="stylesheet" href="static/css/bulma-slider.min.css">
+    <link rel="stylesheet" href="static/css/fontawesome.all.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1/css/academicons.min.css">
+  </noscript>
+  
+  <!-- Fonts - Optimized loading -->
+  <link href="https://fonts.googleapis.com/css?family=Google+Sans|Noto+Sans|Castoro" rel="stylesheet">
+  
+  <!-- Defer non-critical JavaScript -->
+  <script defer src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+  <script defer src="https://documentcloud.adobe.com/view-sdk/main.js"></script>
+  <script defer src="static/js/fontawesome.all.min.js"></script>
+  <script defer src="static/js/bulma-carousel.min.js"></script>
+  <script defer src="static/js/bulma-slider.min.js"></script>
+  <script defer src="static/js/index.js"></script>
+  
+  <!-- Structured Data for Academic Papers -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ScholarlyArticle",
+    "headline": "AmbientNova: Joint Audio-Text Conditioning for Temporally-Aligned Video Animation",
+    "description": "First framework for long-form ambient video generation with precise frame-level audio-visual synchronization",
+    "author": [
+      {
+        "@type": "Person",
+        "name": "Esha Singh"
+      }
+    ],
+    "datePublished": "2025",
+    "keywords": ["audio-conditioned video generation", "latent diffusion models", "temporal alignment", "ambient video synthesis", "multimodal generation"],
+    "isAccessibleForFree": true,
+    "about": [
+      {
+        "@type": "Thing",
+        "name": "Video Generation"
+      },
+      {
+        "@type": "Thing",
+        "name": "Multimodal Learning"
+      }
+    ]
+  }
+  </script>
+  
+  <!-- Website/Organization Structured Data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "AmbientNova Research"
+  }
+  </script>
+</head>
+<body>
+
+
+  <!-- Scroll to Top Button -->
+  <button class="scroll-to-top" onclick="scrollToTop()" title="Scroll to top" aria-label="Scroll to top">
+    <i class="fas fa-chevron-up"></i>
+  </button>
+
+
+  <main id="main-content">
+  <section class="hero">
+    <div class="hero-body">
+      <div class="container is-max-desktop">
+        <div class="columns is-centered">
+          <div class="column has-text-centered">
+            <h1 class="title is-1 publication-title"><span style="color: #4f46e5;">AmbientNova</span>: Joint Audio-Text Conditioning for Temporally-Aligned Video Animation</h1>
+            <div class="is-size-6 publication-authors">
+              <span class="author-block">
+                <a href="https://www.linkedin.com/in/esha-singh-582a17116/" target="_blank">Esha Singh</a>,
+              </span>
+              <span class="author-block">Hassen Dhrif</span>
+            </div>
+
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Video Results Carousel -->
+<section class="hero is-small" style="background: linear-gradient(180deg, #f8fafc 0%, #ffffff 100%); padding: 3rem 0;">
+  <div class="hero-body">
+    <div class="container" style="max-width: 900px;">
+      <h2 class="title is-3 has-text-centered" style="margin-bottom: 2rem; color: #1e293b;">Video Results</h2>
+      <div id="video-carousel" class="carousel results-carousel">
+
+        <!-- Slide 1: Waves Comparison -->
+        <div class="item item-video-waves" style="background: white; border-radius: 16px; box-shadow: 0 8px 16px rgba(0,0,0,0.08); border-top: 4px solid transparent; border-image: linear-gradient(90deg, #667eea, #764ba2) 1; padding: 2.5rem;">
+          <div class="columns is-vcentered" style="margin: 0; gap: 2rem;">
+            <div class="column">
+              <div style="background: linear-gradient(135deg, #fef3f2 0%, #fff 100%); padding: 1.5rem; border-radius: 12px; margin-bottom: 1rem;">
+                <h4 class="subtitle is-5 has-text-centered" style="font-weight: 700; margin-bottom: 1.5rem; color: #dc2626;">
+                  <span style="background: #fee2e2; padding: 0.25rem 1rem; border-radius: 20px; display: inline-block;">Baseline</span>
+                </h4>
+                <video autoplay loop playsinline style="width: 85%; margin: 0 auto; display: block; height: auto; border-radius: 12px; box-shadow: 0 4px 12px rgba(0,0,0,0.15);">
+                  <source src="static/videos/waves-benchmark.mp4" type="video/mp4">
+                </video>
+              </div>
+              <p class="has-text-centered" style="margin-top: 0.75rem; color: #64748b; font-size: 0.95rem;">
+                ocean-noise (fixed category, 2s)
+              </p>
+            </div>
+
+            <div class="column" style="position: relative;">
+              <div style="position: absolute; left: -1rem; top: 50%; transform: translateY(-50%); width: 2px; height: 80%; background: linear-gradient(180deg, transparent, #e2e8f0, transparent);"></div>
+              <div style="background: linear-gradient(135deg, #eff6ff 0%, #fff 100%); padding: 1.5rem; border-radius: 12px; margin-bottom: 1rem;">
+                <h4 class="subtitle is-5 has-text-centered" style="font-weight: 700; margin-bottom: 1.5rem; color: #2563eb;">
+                  <span style="background: linear-gradient(135deg, #667eea, #764ba2); color: white; padding: 0.25rem 1rem; border-radius: 20px; display: inline-block; box-shadow: 0 2px 8px rgba(102, 126, 234, 0.3);">AmbientNova (Ours)</span>
+                </h4>
+                <video autoplay loop playsinline style="width: 85%; margin: 0 auto; display: block; height: auto; border-radius: 12px; box-shadow: 0 4px 12px rgba(102, 126, 234, 0.25);">
+                  <source src="static/videos/waves-ours.mp4" type="video/mp4">
+                </video>
+              </div>
+              <p class="has-text-centered" style="margin-top: 0.75rem; color: #64748b; font-size: 0.95rem;">
+                Prompt: evening beach with gentle ocean noise
+              </p>
+              <p class="has-text-centered" style="margin-top: 0.25rem; font-style: italic; color: #1e293b; font-size: 0.9rem; font-weight: 500;">
+                ✨ Learns finer details, learns to "erase" obstructions.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Slide 2: Desert Comparison -->
+        <div class="item item-video-desert" style="background: white; border-radius: 16px; box-shadow: 0 8px 16px rgba(0,0,0,0.08); border-top: 4px solid transparent; border-image: linear-gradient(90deg, #667eea, #764ba2) 1; padding: 2.5rem;">
+          <div class="columns is-vcentered" style="margin: 0; gap: 2rem;">
+            <div class="column">
+              <div style="background: linear-gradient(135deg, #fef3f2 0%, #fff 100%); padding: 1.5rem; border-radius: 12px; margin-bottom: 1rem;">
+                <h4 class="subtitle is-5 has-text-centered" style="font-weight: 700; margin-bottom: 1.5rem; color: #dc2626;">
+                  <span style="background: #fee2e2; padding: 0.25rem 1rem; border-radius: 20px; display: inline-block;">Baseline</span>
+                </h4>
+                <video autoplay loop playsinline style="width: 85%; margin: 0 auto; display: block; height: auto; border-radius: 12px; box-shadow: 0 4px 12px rgba(0,0,0,0.15);">
+                  <source src="static/videos/desert-benchmark.mp4" type="video/mp4">
+                </video>
+              </div>
+              <p class="has-text-centered" style="margin-top: 0.75rem; color: #64748b; font-size: 0.95rem;">
+                Prompt: 'wind-noise' (fixed category, 2s)
+              </p>
+            </div>
+
+            <div class="column" style="position: relative;">
+              <div style="position: absolute; left: -1rem; top: 50%; transform: translateY(-50%); width: 2px; height: 80%; background: linear-gradient(180deg, transparent, #e2e8f0, transparent);"></div>
+              <div style="background: linear-gradient(135deg, #eff6ff 0%, #fff 100%); padding: 1.5rem; border-radius: 12px; margin-bottom: 1rem;">
+                <h4 class="subtitle is-5 has-text-centered" style="font-weight: 700; margin-bottom: 1.5rem; color: #2563eb;">
+                  <span style="background: linear-gradient(135deg, #667eea, #764ba2); color: white; padding: 0.25rem 1rem; border-radius: 20px; display: inline-block; box-shadow: 0 2px 8px rgba(102, 126, 234, 0.3);">AmbientNova (Ours)</span>
+                </h4>
+                <video autoplay loop playsinline style="width: 85%; margin: 0 auto; display: block; height: auto; border-radius: 12px; box-shadow: 0 4px 12px rgba(102, 126, 234, 0.25);">
+                  <source src="static/videos/desert-ours.mp4" type="video/mp4">
+                </video>
+              </div>
+              <p class="has-text-centered" style="margin-top: 0.75rem; color: #64748b; font-size: 0.95rem;">
+                Prompt: desert dunes with gentle breeze
+              </p>
+              <p class="has-text-centered" style="margin-top: 0.25rem; font-style: italic; color: #1e293b; font-size: 0.9rem; font-weight: 500;">
+                ✨ More motion intelligence and context understanding.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Slide 3: Forest Comparison -->
+        <div class="item item-video-forest" style="background: white; border-radius: 16px; box-shadow: 0 8px 16px rgba(0,0,0,0.08); border-top: 4px solid transparent; border-image: linear-gradient(90deg, #667eea, #764ba2) 1; padding: 2.5rem;">
+          <div class="columns is-vcentered" style="margin: 0; gap: 2rem;">
+            <div class="column">
+              <div style="background: linear-gradient(135deg, #fef3f2 0%, #fff 100%); padding: 1.5rem; border-radius: 12px; margin-bottom: 1rem;">
+                <h4 class="subtitle is-5 has-text-centered" style="font-weight: 700; margin-bottom: 1.5rem; color: #dc2626;">
+                  <span style="background: #fee2e2; padding: 0.25rem 1rem; border-radius: 20px; display: inline-block;">Baseline</span>
+                </h4>
+                <video autoplay loop playsinline style="width: 85%; margin: 0 auto; display: block; height: auto; border-radius: 12px; box-shadow: 0 4px 12px rgba(0,0,0,0.15);">
+                  <source src="static/videos/forest-benchmark.mp4" type="video/mp4">
+                </video>
+              </div>
+              <p class="has-text-centered" style="margin-top: 0.75rem; color: #64748b; font-size: 0.95rem;">
+                Prompt: 'wind noise' (fixed category, 2s)
+              </p>
+            </div>
+
+            <div class="column" style="position: relative;">
+              <div style="position: absolute; left: -1rem; top: 50%; transform: translateY(-50%); width: 2px; height: 80%; background: linear-gradient(180deg, transparent, #e2e8f0, transparent);"></div>
+              <div style="background: linear-gradient(135deg, #eff6ff 0%, #fff 100%); padding: 1.5rem; border-radius: 12px; margin-bottom: 1rem;">
+                <h4 class="subtitle is-5 has-text-centered" style="font-weight: 700; margin-bottom: 1.5rem; color: #2563eb;">
+                  <span style="background: linear-gradient(135deg, #667eea, #764ba2); color: white; padding: 0.25rem 1rem; border-radius: 20px; display: inline-block; box-shadow: 0 2px 8px rgba(102, 126, 234, 0.3);">AmbientNova (Ours)</span>
+                </h4>
+                <video autoplay loop playsinline style="width: 85%; margin: 0 auto; display: block; height: auto; border-radius: 12px; box-shadow: 0 4px 12px rgba(102, 126, 234, 0.25);">
+                  <source src="static/videos/forest-ours.mp4" type="video/mp4">
+                </video>
+              </div>
+              <p class="has-text-centered" style="margin-top: 0.75rem; color: #64748b; font-size: 0.95rem;">
+                Prompt: Forest sounds daytime
+              </p>
+              <p class="has-text-centered" style="margin-top: 0.25rem; font-style: italic; color: #1e293b; font-size: 0.9rem; font-weight: 500;">
+                ✨ Captures rich forest ambience with natural motion.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Slide 4: Rain -->
+        <div class="item item-video-rain" style="background: white; border-radius: 16px; box-shadow: 0 8px 16px rgba(0,0,0,0.08); border-top: 4px solid transparent; border-image: linear-gradient(90deg, #667eea, #764ba2) 1; padding: 2.5rem;">
+          <div class="columns is-centered" style="margin: 0;">
+            <div class="column is-three-fifths">
+              <div style="background: linear-gradient(135deg, #eff6ff 0%, #fff 100%); padding: 2rem; border-radius: 12px; margin-bottom: 1rem;">
+                <h4 class="subtitle is-5 has-text-centered" style="font-weight: 700; margin-bottom: 1.5rem; color: #2563eb;">
+                  <span style="background: linear-gradient(135deg, #667eea, #764ba2); color: white; padding: 0.25rem 1rem; border-radius: 20px; display: inline-block; box-shadow: 0 2px 8px rgba(102, 126, 234, 0.3);">AmbientNova</span>
+                </h4>
+                <video autoplay loop playsinline style="width: 90%; margin: 0 auto; display: block; height: auto; border-radius: 12px; box-shadow: 0 4px 12px rgba(102, 126, 234, 0.25);">
+                  <source src="static/videos/rain.mp4" type="video/mp4">
+                </video>
+              </div>
+              <p class="has-text-centered" style="margin-top: 0.75rem; color: #64748b; font-size: 0.95rem;">
+                Prompt: rain with thunderstorm sounds
+              </p>
+              <p class="has-text-centered" style="margin-top: 0.25rem; font-style: italic; color: #1e293b; font-size: 0.9rem; font-weight: 500;">
+                ✨ Rain droplets and the background responds to storm/cloudburst!
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Slide 5: Typing -->
+        <div class="item item-video-typing" style="background: white; border-radius: 16px; box-shadow: 0 8px 16px rgba(0,0,0,0.08); border-top: 4px solid transparent; border-image: linear-gradient(90deg, #667eea, #764ba2) 1; padding: 2.5rem;">
+          <div class="columns is-centered" style="margin: 0;">
+            <div class="column is-three-fifths">
+              <div style="background: linear-gradient(135deg, #eff6ff 0%, #fff 100%); padding: 2rem; border-radius: 12px; margin-bottom: 1rem;">
+                <h4 class="subtitle is-5 has-text-centered" style="font-weight: 700; margin-bottom: 1.5rem; color: #2563eb;">
+                  <span style="background: linear-gradient(135deg, #667eea, #764ba2); color: white; padding: 0.25rem 1rem; border-radius: 20px; display: inline-block; box-shadow: 0 2px 8px rgba(102, 126, 234, 0.3);">AmbientNova</span>
+                </h4>
+                <video autoplay loop playsinline style="width: 90%; margin: 0 auto; display: block; height: auto; border-radius: 12px; box-shadow: 0 4px 12px rgba(102, 126, 234, 0.25);">
+                  <source src="static/videos/typing.mp4" type="video/mp4">
+                </video>
+              </div>
+              <p class="has-text-centered" style="margin-top: 0.75rem; color: #64748b; font-size: 0.95rem;">
+                Prompt: clicking combined with typing ambience
+              </p>
+              <p class="has-text-centered" style="margin-top: 0.25rem; font-style: italic; color: #1e293b; font-size: 0.9rem; font-weight: 500;">
+                ✨ Notice how hands hit the keys!
+              </p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+</section>
+<!-- End video carousel -->
+
+<!-- Paper abstract -->
+<section class="section hero is-light">
+  <div class="container is-max-desktop">
+    <div class="columns is-centered has-text-centered">
+      <div class="column is-four-fifths">
+        <h2 class="title is-3">Abstract</h2>
+        <div class="content has-text-justified">
+          <p>
+            Recent advances in latent diffusion modeling have enabled high-fidelity video generation from diverse conditioning signals—text, audio, or even zero-shot synthesis. Yet a critical gap persists: while ambient sounds encode rich temporal narratives, current models reduce these dynamic soundscapes to static semantic prompts, generating mere seconds of loosely-coupled visuals.
+          </p>
+          <p>
+            Current methods, limited to ≤ 2 second response, cannot capture the extended temporal dependencies inherent in ambient phenomena like rainfall intensifying or flames flickering to crackling sounds.
+          </p>
+          <p>
+            We present the first framework for long-form (30-60s) ambient video generation with precise frame-level audio-visual synchronization, transforming ambient soundscapes into coherent visual narratives that maintain both semantic consistency and fine-grained temporal alignment throughout their duration. Our end-to-end training framework for audio-conditioned video generation is compatible with existing latent diffusion models (LDM). Our approach introduces three key technical contributions: <strong>hierarchical multimodal conditioning</strong>, <strong>fine-grained temporal alignment</strong>, and an <strong>adapted latent diffusion architecture for long-form generation</strong>.
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<!-- End paper abstract -->
+
+
+<!-- Methodology Grid -->
+<section class="section">
+  <div class="container is-max-desktop">
+    <h2 class="title is-3 has-text-centered">Methodology</h2>
+    <div class="columns is-multiline">
+
+      <!-- Row 1 -->
+      <div class="column is-half">
+        <figure class="image">
+          <img src="static/images/baseline_vs_our_approach.png" alt="Baseline Comparison" loading="lazy" style="border-radius: 8px; box-shadow: 0 2px 4px rgba(0,0,0,0.1);"/>
+        </figure>
+        <p class="has-text-centered" style="margin-top: 1rem; font-weight: 500; color: #1e293b;">
+          Approach Comparison: Our hierarchical approach vs. baseline methods
+        </p>
+      </div>
+
+      <div class="column is-half">
+        <figure class="image">
+          <img src="static/images/dataset_parsing_tool.png" alt="Dataset Processing" loading="lazy" style="border-radius: 8px; box-shadow: 0 2px 4px rgba(0,0,0,0.1);"/>
+        </figure>
+        <p class="has-text-centered" style="margin-top: 1rem; font-weight: 500; color: #1e293b;">
+          Data Processing Pipeline: Dataset parsing and preprocessing workflow
+        </p>
+      </div>
+
+      <!-- Row 2 -->
+      <div class="column is-half">
+        <figure class="image">
+          <img src="static/images/multimodality_encoding.png" alt="Multimodal Encoding" loading="lazy" style="border-radius: 8px; box-shadow: 0 2px 4px rgba(0,0,0,0.1);"/>
+        </figure>
+        <p class="has-text-centered" style="margin-top: 1rem; font-weight: 500; color: #1e293b;">
+          Hierarchical Multimodal Conditioning: Joint audio-text encoding for temporal alignment
+        </p>
+      </div>
+
+      <div class="column is-half">
+        <figure class="image">
+          <img src="static/images/audio_video_temporal_sync_classifier.png" alt="Temporal Sync Classifier" loading="lazy" style="border-radius: 8px; box-shadow: 0 2px 4px rgba(0,0,0,0.1);"/>
+        </figure>
+        <p class="has-text-centered" style="margin-top: 1rem; font-weight: 500; color: #1e293b;">
+          Temporal Sync Classifier: Frame-level audio-visual synchronization mechanism
+        </p>
+      </div>
+
+      <!-- Row 3 - Centered, Larger Architecture -->
+      <div class="column is-two-thirds is-offset-2">
+        <figure class="image">
+          <img src="static/images/model_architecture_design.png" alt="Overall Architecture" loading="lazy" style="border-radius: 8px; box-shadow: 0 2px 4px rgba(0,0,0,0.1);"/>
+        </figure>
+        <p class="has-text-centered" style="margin-top: 1rem; font-weight: 500; color: #1e293b;">
+          Overall Architecture: End-to-end framework for audio-conditioned video generation
+        </p>
+      </div>
+
+    </div>
+  </div>
+</section>
+<!-- End methodology grid -->
+
+<!-- Results Summary Section -->
+<section class="section hero is-light">
+  <div class="container is-max-desktop">
+    <h2 class="title is-3 has-text-centered">Results Summary</h2>
+    <div class="columns is-centered">
+      <div class="column is-four-fifths">
+        <figure class="image">
+          <img src="static/images/results_summary.png" alt="Qualitative and Quantitative Results Summary" loading="lazy" style="border-radius: 12px; box-shadow: 0 4px 6px rgba(0,0,0,0.1);"/>
+        </figure>
+        <p class="has-text-centered" style="margin-top: 1.5rem; font-size: 1.05rem; color: #64748b;">
+          Comprehensive overview of our qualitative and quantitative performance across multiple ambient video generation scenarios, demonstrating superior temporal alignment and visual quality.
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+<!-- End results summary -->
+
+
+
+
+<!--BibTex citation -->
+  <section class="section" id="BibTeX">
+    <div class="container is-max-desktop content">
+      <div class="bibtex-header">
+        <h2 class="title">BibTeX</h2>
+        <button class="copy-bibtex-btn" onclick="copyBibTeX()" title="Copy BibTeX to clipboard">
+          <i class="fas fa-copy"></i>
+          <span class="copy-text">Copy</span>
+        </button>
+      </div>
+      <pre id="bibtex-code"><code>@article{singh2025ambientnova,
+  title={AmbientNova: Joint Audio-Text Conditioning for Temporally-Aligned Video Animation},
+  author={Singh, Esha},
+  journal={arXiv preprint},
+  year={2025},
+  note={Work in progress}
+}</code></pre>
+    </div>
+</section>
+<!--End BibTex citation -->
+
+
+  <footer class="footer">
+  <div class="container">
+    <div class="columns is-centered">
+      <div class="column is-8">
+        <div class="content">
+
+          <p>
+            This website is licensed under a <a rel="license" href="http://creativecommons.org/licenses/by-sa/4.0/" target="_blank">Creative Commons Attribution-ShareAlike 4.0 International License</a>.
+          </p>
+
+        </div>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<!-- Statcounter tracking code -->
+  
+<!-- You can add a tracker to track page visits by creating an account at statcounter.com -->
+
+    <!-- End of Statcounter Code -->
+
+  </body>
+  </html>
